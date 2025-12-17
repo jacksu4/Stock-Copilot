@@ -1,0 +1,2 @@
+# Stock-Copilot
+Stock Copilot
